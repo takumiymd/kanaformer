@@ -1,0 +1,23 @@
+{
+ "dictionary": "unidic-cwj-202302",
+ "fineweb2": {
+  "sentences": 290865316,
+  "exam_copies": 256695,
+  "repeats": 49295169,
+  "targets": 236116467,
+  "no_reading": 5196985,
+  "chars": 7724683243,
+  "reading_chars": 9561668930
+ },
+ "supervised": {
+  "tatoeba_train": {
+   "sentences": 223366,
+   "read": 223364
+  },
+  "claude_sentences": {
+   "sentences": 24598,
+   "read": 24597
+  }
+ },
+ "minutes": 118.7
+}

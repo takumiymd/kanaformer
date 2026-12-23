@@ -1,0 +1,117 @@
+{
+ "exams": {
+  "ajimee": {
+   "cases": 200,
+   "exact": 178,
+   "variant": 3,
+   "right_words": 181,
+   "score": 0.905,
+   "exact_rate": 0.89,
+   "cer": 0.010411736867013724,
+   "seconds": 12.9,
+   "date": "2026-12-17"
+  },
+  "dev": {
+   "cases": 1000,
+   "exact": 730,
+   "variant": 192,
+   "right_words": 922,
+   "score": 0.922,
+   "exact_rate": 0.73,
+   "cer": 0.035724830233244756,
+   "seconds": 43.4,
+   "date": "2026-12-17"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 461,
+   "variant": 103,
+   "right_words": 564,
+   "score": 0.8980891719745223,
+   "exact_rate": 0.7340764331210191,
+   "cer": 0.0283234017509012,
+   "seconds": 33.3,
+   "date": "2026-12-17"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 267,
+   "score": 0.8585209003215434,
+   "seconds": 7.4,
+   "date": "2026-12-17"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 725,
+   "variant": 196,
+   "right_words": 921,
+   "score": 0.921,
+   "exact_rate": 0.725,
+   "cer": 0.03661871358934728,
+   "seconds": 41.2,
+   "date": "2026-12-17"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 4376,
+   "variant": 1167,
+   "right_words": 5543,
+   "score": 0.9238333333333333,
+   "exact_rate": 0.7293333333333333,
+   "cer": 0.0360798311870156,
+   "seconds": 240.1,
+   "date": "2026-12-17"
+  },
+  "dev2": {
+   "cases": 1000,
+   "exact": 723,
+   "variant": 199,
+   "right_words": 922,
+   "score": 0.922,
+   "exact_rate": 0.723,
+   "cer": 0.0367877177443165,
+   "seconds": 35.6,
+   "date": "2026-12-18"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 461,
+   "variant": 103,
+   "right_words": 564,
+   "score": 0.8980891719745223,
+   "exact_rate": 0.7340764331210191,
+   "cer": 0.028470536305451336,
+   "seconds": 28.1,
+   "date": "2026-12-18"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 4345,
+   "variant": 1182,
+   "right_words": 5527,
+   "score": 0.9211666666666667,
+   "exact_rate": 0.7241666666666666,
+   "cer": 0.036868676908513615,
+   "seconds": 205.0,
+   "date": "2026-12-18"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 719,
+   "variant": 200,
+   "right_words": 919,
+   "score": 0.919,
+   "exact_rate": 0.719,
+   "cer": 0.03751040304363334,
+   "seconds": 34.4,
+   "date": "2026-12-18"
+  }
+ },
+ "converter": "mitsume-xsmall",
+ "uses_context": true,
+ "engine_commit": "2eb502377e1b4fcb04fdd3fa20f801dca2b86772",
+ "model": "mitsume-v1-xsmall",
+ "model_sha256": "7ad55a616891d16557354505facf59e7f1e813d2ef75c2c0a4d465bc506f7db2",
+ "settings": "CPU, q8_0 CharLM (mitsume-ggml-eval defaults), 5 candidates",
+ "about": "mitsume-v1-xsmall, 27.6M parameters"
+}

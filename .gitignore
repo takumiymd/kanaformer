@@ -1,0 +1,11 @@
+# Big files live in the cache folder (~/.cache/kanaformer, or $KANAFORMER_HOME), never in git:
+# downloaded text, training files, checkpoints, models, other converters' builds.
+/cache/
+*.parquet
+*.bin
+*.gguf
+*.safetensors
+*.pt
+__pycache__/
+*.egg-info/
+.venv/

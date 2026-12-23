@@ -1,0 +1,116 @@
+{
+ "exams": {
+  "ajimee": {
+   "cases": 200,
+   "exact": 161,
+   "variant": 17,
+   "right_words": 178,
+   "score": 0.89,
+   "exact_rate": 0.805,
+   "cer": 0.018374558303886925,
+   "seconds": 13.2,
+   "date": "2026-12-17"
+  },
+  "dev": {
+   "cases": 1000,
+   "exact": 654,
+   "variant": 281,
+   "right_words": 935,
+   "score": 0.935,
+   "exact_rate": 0.654,
+   "cer": 0.04044877472689696,
+   "seconds": 50.3,
+   "date": "2026-12-17"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 428,
+   "variant": 169,
+   "right_words": 597,
+   "score": 0.9506369426751592,
+   "exact_rate": 0.6815286624203821,
+   "cer": 0.030236150960052968,
+   "seconds": 37.0,
+   "date": "2026-12-17"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 269,
+   "score": 0.864951768488746,
+   "seconds": 8.1,
+   "date": "2026-12-17"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 679,
+   "variant": 266,
+   "right_words": 945,
+   "score": 0.945,
+   "exact_rate": 0.679,
+   "cer": 0.03774818689810962,
+   "seconds": 44.5,
+   "date": "2026-12-17"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 4044,
+   "variant": 1553,
+   "right_words": 5597,
+   "score": 0.9328333333333333,
+   "exact_rate": 0.674,
+   "cer": 0.03988601179324354,
+   "seconds": 289.1,
+   "date": "2026-12-17"
+  },
+  "dev2": {
+   "cases": 1000,
+   "exact": 566,
+   "variant": 362,
+   "right_words": 928,
+   "score": 0.928,
+   "exact_rate": 0.566,
+   "cer": 0.06330085621493947,
+   "seconds": 40.4,
+   "date": "2026-12-18"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 416,
+   "variant": 178,
+   "right_words": 594,
+   "score": 0.945859872611465,
+   "exact_rate": 0.6624203821656051,
+   "cer": 0.03398808210108144,
+   "seconds": 33.1,
+   "date": "2026-12-18"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 3485,
+   "variant": 2076,
+   "right_words": 5561,
+   "score": 0.9268333333333333,
+   "exact_rate": 0.5808333333333333,
+   "cer": 0.06292030686098567,
+   "seconds": 258.9,
+   "date": "2026-12-18"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 562,
+   "variant": 376,
+   "right_words": 938,
+   "score": 0.938,
+   "exact_rate": 0.562,
+   "cer": 0.06449887052669123,
+   "seconds": 45.4,
+   "date": "2026-12-18"
+  }
+ },
+ "converter": "karukan-small",
+ "uses_context": true,
+ "engine_commit": "9e98d966d2481d2aefe9910416ce78778462fca6",
+ "model": "jinen-v2-small-q8",
+ "settings": "karukan ajimee-bench: greedy generation, left context on, n_ctx 512",
+ "about": "jinen-v2-small (Q8_0), 109.5M parameters"
+}

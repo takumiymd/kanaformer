@@ -1,0 +1,31 @@
+[project]
+name = "kanaformer"
+version = "0.0.1"
+description = "Kanaformer: neural kana-kanji conversion for JIME"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Scoring splits sentences into words with MeCab and UniDic. These two versions are the ones
+    # JIME's tools/score_eval.py was run with, so scores here match JIME's published ones.
+    "fugashi==1.5.2",
+    "unidic-lite==1.0.8",
+    "huggingface_hub>=0.30",
+    "pyarrow>=18",
+    "numpy>=2",
+]
+
+[project.optional-dependencies]
+# Training needs PyTorch with CUDA (torch.optim.Muon came with 2.9).
+train = ["torch==2.15.0"]
+dev = ["pytest"]
+
+[project.scripts]
+kanaformer = "kanaformer.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

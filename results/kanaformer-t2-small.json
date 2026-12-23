@@ -1,0 +1,116 @@
+{
+ "exams": {
+  "dev2": {
+   "cases": 1000,
+   "exact": 773,
+   "variant": 177,
+   "right_words": 950,
+   "score": 0.95,
+   "exact_rate": 0.773,
+   "cer": 0.029288455860643638,
+   "seconds": 1.2,
+   "date": "2026-12-20"
+  },
+  "dev": {
+   "cases": 1000,
+   "exact": 656,
+   "variant": 286,
+   "right_words": 942,
+   "score": 0.942,
+   "exact_rate": 0.656,
+   "cer": 0.06471803956303514,
+   "seconds": 2.2,
+   "date": "2026-12-20"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 496,
+   "variant": 101,
+   "right_words": 597,
+   "score": 0.9506369426751592,
+   "exact_rate": 0.7898089171974523,
+   "cer": 0.02413006694622232,
+   "seconds": 0.8,
+   "date": "2026-12-20"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 229,
+   "score": 0.7363344051446945,
+   "seconds": 0.3,
+   "date": "2026-12-20"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 3953,
+   "variant": 1668,
+   "right_words": 5621,
+   "score": 0.9368333333333333,
+   "exact_rate": 0.6588333333333334,
+   "cer": 0.06474451259194983,
+   "seconds": 5.0,
+   "date": "2026-12-20"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 510,
+   "variant": 91,
+   "right_words": 601,
+   "score": 0.9570063694267515,
+   "exact_rate": 0.8121019108280255,
+   "cer": 0.019127492091517692,
+   "seconds": 0.8,
+   "date": "2026-12-20"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 4642,
+   "variant": 1014,
+   "right_words": 5656,
+   "score": 0.9426666666666667,
+   "exact_rate": 0.7736666666666666,
+   "cer": 0.029788786558068905,
+   "seconds": 4.8,
+   "date": "2026-12-20"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 628,
+   "variant": 301,
+   "right_words": 929,
+   "score": 0.929,
+   "exact_rate": 0.628,
+   "cer": 0.07002734514326477,
+   "seconds": 1.2,
+   "date": "2026-12-20"
+  },
+  "ajimee": {
+   "cases": 200,
+   "exact": 130,
+   "variant": 6,
+   "right_words": 136,
+   "score": 0.68,
+   "exact_rate": 0.65,
+   "cer": 0.03881439661256175,
+   "seconds": 2.9,
+   "date": "2026-12-20"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 764,
+   "variant": 178,
+   "right_words": 942,
+   "score": 0.942,
+   "exact_rate": 0.764,
+   "cer": 0.0313874687908691,
+   "seconds": 1.1,
+   "date": "2026-12-20"
+  }
+ },
+ "converter": "kanaformer-t2-small",
+ "uses_context": true,
+ "about": "kanaformer t2-small, 26.6M parameters, 4 hours of training (stage 4)",
+ "model": "t2-small",
+ "model_sha256": "5419a26c36be3113eb3dfb4b40f6ccdd7ce0c940064dfba85d22fcba634ac613",
+ "settings": "graphics card, bf16, greedy; left context, at most 64 characters"
+}

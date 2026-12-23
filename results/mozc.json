@@ -1,0 +1,116 @@
+{
+ "exams": {
+  "dev": {
+   "cases": 1000,
+   "exact": 625,
+   "variant": 190,
+   "right_words": 815,
+   "score": 0.815,
+   "exact_rate": 0.625,
+   "cer": 0.04901092412164157,
+   "seconds": 5.1,
+   "date": "2026-12-17"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 396,
+   "variant": 99,
+   "right_words": 495,
+   "score": 0.7882165605095541,
+   "exact_rate": 0.6305732484076433,
+   "cer": 0.036857205914809094,
+   "seconds": 4.2,
+   "date": "2026-12-17"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 240,
+   "score": 0.7717041800643086,
+   "seconds": 0.8,
+   "date": "2026-12-17"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 3740,
+   "variant": 1152,
+   "right_words": 4892,
+   "score": 0.8153333333333334,
+   "exact_rate": 0.6233333333333333,
+   "cer": 0.050446683889798255,
+   "seconds": 29.2,
+   "date": "2026-12-17"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 624,
+   "variant": 197,
+   "right_words": 821,
+   "score": 0.821,
+   "exact_rate": 0.624,
+   "cer": 0.052193556057543694,
+   "seconds": 4.8,
+   "date": "2026-12-17"
+  },
+  "ajimee": {
+   "cases": 200,
+   "exact": 102,
+   "variant": 4,
+   "right_words": 106,
+   "score": 0.53,
+   "exact_rate": 0.51,
+   "cer": 0.05934997644842204,
+   "seconds": 1.6,
+   "date": "2026-12-17"
+  },
+  "dev2": {
+   "cases": 1000,
+   "exact": 633,
+   "variant": 188,
+   "right_words": 821,
+   "score": 0.821,
+   "exact_rate": 0.633,
+   "cer": 0.048656628284617656,
+   "seconds": 4.9,
+   "date": "2026-12-18"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 400,
+   "variant": 99,
+   "right_words": 499,
+   "score": 0.7945859872611465,
+   "exact_rate": 0.6369426751592356,
+   "cer": 0.03612153314205841,
+   "seconds": 4.0,
+   "date": "2026-12-18"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 3771,
+   "variant": 1140,
+   "right_words": 4911,
+   "score": 0.8185,
+   "exact_rate": 0.6285,
+   "cer": 0.04967755931133769,
+   "seconds": 28.9,
+   "date": "2026-12-18"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 635,
+   "variant": 193,
+   "right_words": 828,
+   "score": 0.828,
+   "exact_rate": 0.635,
+   "cer": 0.05136131256687671,
+   "seconds": 4.8,
+   "date": "2026-12-18"
+  }
+ },
+ "converter": "mozc",
+ "uses_context": false,
+ "server": "/usr/lib/mozc/mozc_server",
+ "server_sha256": "762ab9f0f0257affae4f88bc8c96c11e5a1d6795b4d96089baa5c60adf528b3c",
+ "package": "fcitx5-mozc 3.35.6354.2-1",
+ "settings": "default config, incognito, no history learning; romaji typing, Space, Enter"
+}

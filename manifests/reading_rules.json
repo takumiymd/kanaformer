@@ -1,0 +1,50 @@
+{
+ "checked_sentences": 99237,
+ "without_rules": {
+  "kanji_words": 0.9808,
+  "sentences": 0.9499
+ },
+ "cross_validated": {
+  "seen>=3 share>=0.6": {
+   "kanji_words": 0.9844,
+   "sentences": 0.959
+  },
+  "seen>=3 share>=0.75": {
+   "kanji_words": 0.9844,
+   "sentences": 0.9588
+  },
+  "seen>=3 share>=0.9": {
+   "kanji_words": 0.9843,
+   "sentences": 0.9588
+  },
+  "seen>=5 share>=0.6": {
+   "kanji_words": 0.984,
+   "sentences": 0.958
+  },
+  "seen>=5 share>=0.75": {
+   "kanji_words": 0.984,
+   "sentences": 0.9579
+  },
+  "seen>=5 share>=0.9": {
+   "kanji_words": 0.984,
+   "sentences": 0.9579
+  },
+  "seen>=10 share>=0.6": {
+   "kanji_words": 0.9836,
+   "sentences": 0.9567
+  },
+  "seen>=10 share>=0.75": {
+   "kanji_words": 0.9836,
+   "sentences": 0.9567
+  },
+  "seen>=10 share>=0.9": {
+   "kanji_words": 0.9835,
+   "sentences": 0.9567
+  }
+ },
+ "chosen": {
+  "min_seen": 3,
+  "share": 0.9
+ },
+ "rules": 494
+}

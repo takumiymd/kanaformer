@@ -1,0 +1,8 @@
+{
+ "rule": "crc32(host) % 500 == 0, hosts with at most 1000 documents",
+ "documents": 8825020,
+ "hosts": 1692508,
+ "held_out_documents": 14859,
+ "held_out_hosts": 3483,
+ "held_out_share": 0.00168
+}

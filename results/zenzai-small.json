@@ -1,0 +1,117 @@
+{
+ "exams": {
+  "ajimee": {
+   "cases": 200,
+   "exact": 171,
+   "variant": 1,
+   "right_words": 172,
+   "score": 0.86,
+   "exact_rate": 0.855,
+   "cer": 0.016304347826086956,
+   "seconds": 48.3,
+   "date": "2026-12-17"
+  },
+  "dev": {
+   "cases": 1000,
+   "exact": 738,
+   "variant": 196,
+   "right_words": 934,
+   "score": 0.934,
+   "exact_rate": 0.738,
+   "cer": 0.036138175376439326,
+   "seconds": 141.3,
+   "date": "2026-12-17"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 482,
+   "variant": 91,
+   "right_words": 573,
+   "score": 0.9124203821656051,
+   "exact_rate": 0.767515923566879,
+   "cer": 0.025895681600823953,
+   "seconds": 93.8,
+   "date": "2026-12-17"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 253,
+   "score": 0.8135048231511254,
+   "seconds": 28.1,
+   "date": "2026-12-17"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 751,
+   "variant": 177,
+   "right_words": 928,
+   "score": 0.928,
+   "exact_rate": 0.751,
+   "cer": 0.03489478064439425,
+   "seconds": 134.0,
+   "date": "2026-12-17"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 4368,
+   "variant": 1163,
+   "right_words": 5531,
+   "score": 0.9218333333333333,
+   "exact_rate": 0.728,
+   "cer": 0.036937700909144694,
+   "seconds": 781.0,
+   "date": "2026-12-17"
+  },
+  "dev2": {
+   "cases": 1000,
+   "exact": 736,
+   "variant": 197,
+   "right_words": 933,
+   "score": 0.933,
+   "exact_rate": 0.736,
+   "cer": 0.0366696191319752,
+   "seconds": 118.9,
+   "date": "2026-12-18"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 480,
+   "variant": 92,
+   "right_words": 572,
+   "score": 0.910828025477707,
+   "exact_rate": 0.7643312101910829,
+   "cer": 0.026189950709924227,
+   "seconds": 84.9,
+   "date": "2026-12-18"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 4383,
+   "variant": 1144,
+   "right_words": 5527,
+   "score": 0.9211666666666667,
+   "exact_rate": 0.7305,
+   "cer": 0.03659258090598931,
+   "seconds": 651.3,
+   "date": "2026-12-18"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 755,
+   "variant": 181,
+   "right_words": 936,
+   "score": 0.936,
+   "exact_rate": 0.755,
+   "cer": 0.03447865889906075,
+   "seconds": 101.3,
+   "date": "2026-12-18"
+  }
+ },
+ "converter": "zenzai-small",
+ "uses_context": true,
+ "engine_commit": "6da817432df43103904332a237a424a1ff015d14",
+ "model": "models/zenz-v3.2-small/ggml-model-Q5_K_M.gguf",
+ "model_sha256": "29c223d4c23327b80fd13ebb5ab2555057a46317997d5da391584ffbef0db673",
+ "settings": "anco evaluate defaults: config_n_best 10, unlimited Zenzai inference, left context",
+ "about": "zenz-v3.2-small (Q5_K_M), 95.1M parameters"
+}

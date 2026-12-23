@@ -1,0 +1,129 @@
+{
+ "exams": {
+  "dev": {
+   "cases": 1000,
+   "exact": 712,
+   "variant": 233,
+   "right_words": 945,
+   "score": 0.945,
+   "exact_rate": 0.712,
+   "cer": 0.039740183052849126,
+   "seconds": 42.4,
+   "date": "2026-12-17"
+  },
+  "everyday": {
+   "cases": 628,
+   "exact": 433,
+   "variant": 147,
+   "right_words": 580,
+   "score": 0.9235668789808917,
+   "exact_rate": 0.6894904458598726,
+   "cer": 0.03207533289192967,
+   "seconds": 32.1,
+   "date": "2026-12-17"
+  },
+  "mozc": {
+   "cases": 311,
+   "passed": 242,
+   "score": 0.7781350482315113,
+   "seconds": 10.7,
+   "date": "2026-12-17"
+  },
+  "heldout": {
+   "cases": 6000,
+   "exact": 4289,
+   "variant": 1525,
+   "right_words": 5814,
+   "score": 0.969,
+   "exact_rate": 0.7148333333333333,
+   "cer": 0.038160411777466624,
+   "seconds": 315.6,
+   "date": "2026-12-17"
+  },
+  "test": {
+   "cases": 1000,
+   "exact": 696,
+   "variant": 251,
+   "right_words": 947,
+   "score": 0.947,
+   "exact_rate": 0.696,
+   "cer": 0.04226608013315896,
+   "seconds": 52.9,
+   "date": "2026-12-17"
+  },
+  "ajimee": {
+   "cases": 200,
+   "exact": 92,
+   "variant": 13,
+   "right_words": 105,
+   "score": 0.525,
+   "exact_rate": 0.46,
+   "cer": 0.08423529411764706,
+   "seconds": 12.9,
+   "date": "2026-12-17"
+  },
+  "anchors": {
+   "cases": 306,
+   "exact": 306,
+   "variant": 0,
+   "right_words": 306,
+   "score": 1.0,
+   "exact_rate": 1.0,
+   "cer": 0.0,
+   "seconds": 13.1,
+   "date": "2026-12-17"
+  },
+  "dev2": {
+   "cases": 1000,
+   "exact": 725,
+   "variant": 213,
+   "right_words": 938,
+   "score": 0.938,
+   "exact_rate": 0.725,
+   "cer": 0.037555358724534985,
+   "seconds": 48.8,
+   "date": "2026-12-18"
+  },
+  "everyday2": {
+   "cases": 628,
+   "exact": 435,
+   "variant": 145,
+   "right_words": 580,
+   "score": 0.9235668789808917,
+   "exact_rate": 0.6926751592356688,
+   "cer": 0.03207533289192967,
+   "seconds": 32.0,
+   "date": "2026-12-18"
+  },
+  "heldout2": {
+   "cases": 6000,
+   "exact": 4326,
+   "variant": 1453,
+   "right_words": 5779,
+   "score": 0.9631666666666666,
+   "exact_rate": 0.721,
+   "cer": 0.03756877748634311,
+   "seconds": 309.3,
+   "date": "2026-12-18"
+  },
+  "test2": {
+   "cases": 1000,
+   "exact": 705,
+   "variant": 241,
+   "right_words": 946,
+   "score": 0.946,
+   "exact_rate": 0.705,
+   "cer": 0.04101771489715848,
+   "seconds": 41.8,
+   "date": "2026-12-18"
+  }
+ },
+ "converter": "jime-dec17-rinna",
+ "uses_context": false,
+ "about": "JIME development build, later on 2026-12-17 (readings may start with a particle) + the fine-tuned rinna model",
+ "binary": "~/.cache/kanaformer/baselines/jime/jime-dec17-rinna/jime",
+ "binary_sha256": "cc9a67515da3fb864904818e8d1aafe74144afdcb826ab443d113d7914d5b117",
+ "settings": "jime eval --tsv: no user history, first candidate",
+ "model": "~/.cache/kanaformer/baselines/jime/rinna-model.bin",
+ "model_sha256": "feed2f7ac609c54ccf825209d7bf8496702fb00c61d5147cdb23628d0a366261"
+}

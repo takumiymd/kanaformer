@@ -1,0 +1,13 @@
+{
+ "coverage": 0.9999,
+ "web_sentences": 235717333,
+ "supervised_sentences": 247961,
+ "text_characters": 7715704210,
+ "distinct_text_characters": 6437,
+ "kept_text_characters": 3619,
+ "rarest_kept_count": 1756,
+ "web_sentences_fully_kept": 0.99714,
+ "supervised_sentences_fully_kept": 0.99915,
+ "reading_characters": 9550486960,
+ "distinct_reading_characters": 176
+}
